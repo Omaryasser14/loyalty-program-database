@@ -166,6 +166,6 @@ Measured with `EXPLAIN ANALYZE` on 200,000 generated rows (MySQL 8.0.46, one run
 
 ## Team
 
-Built by Amr Yehia, Omar Shibl and Omar Mashhour for Fundamentals of Database Systems (CSE462a), MSA University, 2026.
+Built by Amr Yehia, Omar Shibl and Omar Mashhour for Fundamentals of Database Systems, 2026.
 
 The SQL was revised after the course submission: the original schema was corrected, and the purchase procedure, tests, roles and benchmark were added.
